@@ -1,10 +1,11 @@
 # Expense Tracker App
-A simple expense tracker application, built with React/Node.js, Bootstrap v4, Moment.js, and deployed via Heroku
+A browser-based expense tracker built with React, Bootstrap v4, and Moment.js.
+
+**Project status:** Historical portfolio project. The former Heroku deployment has been retired. Modernization is deferred.
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ## Links
-[View Application on Heroku](https://arcane-peak-81489.herokuapp.com/)  
 [View GitHub Repository](https://github.com/jazfunk/expense-tracker-react-app.git)
 
 
@@ -48,4 +49,4 @@ Run app in the development mode:  Open [http://localhost:3000](http://localhost:
 * [Heroku](https://www.heroku.com)
 
 ## Author
-* **Jeff King** - *Full Stack Software Developer* - [GitHub](https://github.com/jazfunk) | [LinkedIn](https://www.linkedin.com/in/jeffking222/) | [Website](https://jeff-king.net)
+* **Jeff King** - *Full Stack Software Developer* - [GitHub](https://github.com/jazfunk) | [LinkedIn](https://www.linkedin.com/in/jeffking222/) | [Website](https://jazfunk.github.io/)
